@@ -105,7 +105,4 @@ The analysis should be interpreted and shared in accordance with applicable  inf
 - Do not use descriptive attendance patterns alone to make clinical decisions or draw causal conclusions.
 
 The published project focuses on aggregated attendance information and analytical outputs.
-:::
 
-The Excel workbook and dashboard image will be added to the repository as project files.
-:::
