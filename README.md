@@ -1,7 +1,7 @@
 
 # Alcohol-Related A&E Attendance Analytics
 
-## Project Overview
+## Introduction: Alcohol Poisoning and Its Public Health Implications
 
 Alcohol poisoning is a potentially life-threatening condition caused by consuming excessive amounts of alcohol over a short period. It can impair vital functions such as breathing, heart rate and consciousness, and may require urgent medical intervention.
 
@@ -12,9 +12,15 @@ Accident and Emergency (A&E) departments play an important role in responding to
 From a public health perspective, analysing attendance patterns can also help identify when healthcare services may experience greater pressure and where further investigation or targeted prevention initiatives may be beneficial.
 
 
-## Project Dashboard
+## Project Overview
 
-![Alcohol-Related A&E Attendance Dashboard](dashboard/alcohol-attendance-dashboard.png)
+This project analyses alcohol-related Accident and Emergency (A&E) attendance patterns using Microsoft Excel.
+
+The analysis explores variations in attendance across weekdays, months and selected dates to identify patterns that may have implications for emergency healthcare service demand.
+
+Using Power Query, Power Pivot, DAX and Excel dashboard tools, I prepared and analysed the dataset and developed an interactive dashboard to communicate key findings.
+
+The project aims to demonstrate how healthcare data can be transformed into meaningful insights to support evidence-informed service planning and resource allocation.
 
 ## Business Questions
 
@@ -23,6 +29,12 @@ From a public health perspective, analysing attendance patterns can also help id
 3. Which selected dates recorded the highest and lowest attendance?
 4. How does average weekend attendance compare with weekday attendance?
 5. How can these patterns inform service planning?
+
+
+## Project Dashboard
+
+![Alcohol-Related A&E Attendance Dashboard](dashboard/alcohol-attendance-dashboard.png)
+
 
 ## Tools and Techniques
 
