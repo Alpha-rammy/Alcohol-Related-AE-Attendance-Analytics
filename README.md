@@ -3,8 +3,6 @@
 
 ## Project Overview
 
-## Introduction: Alcohol Poisoning and Its Public Health Implications
-
 Alcohol poisoning is a potentially life-threatening condition caused by consuming excessive amounts of alcohol over a short period. It can impair vital functions such as breathing, heart rate and consciousness, and may require urgent medical intervention.
 
 Beyond acute alcohol poisoning, harmful alcohol consumption is a significant public health concern. It is associated with injuries, accidents, violence, liver disease, cardiovascular conditions and other alcohol-related health complications. These consequences can place considerable pressure on emergency healthcare services and contribute to wider health and social inequalities.
