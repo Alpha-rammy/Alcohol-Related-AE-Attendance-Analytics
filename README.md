@@ -1,2 +1,104 @@
-# Alcohol-Related-AE-Attendance-Analytics
-Excel-based analysis of alcohol-related A&amp;E attendance patterns, including weekday and monthly variation, interactive dashboard reporting, findings and recommendations.
+
+# Alcohol-Related A&E Attendance Analytics
+
+## Project Overview
+
+This project analyses alcohol-related Accident and Emergency (A&E) attendance patterns using Microsoft Excel.
+
+The aim is to identify variations in attendance across weekdays, months and selected dates, and translate the findings into insights that can support healthcare service planning and resource allocation.
+
+An interactive Excel dashboard was developed to present the analysis through key performance indicators, charts and slicers.
+
+## Business Questions
+
+1. Which days of the week record the highest average alcohol-related A&E attendance?
+2. How does attendance vary across the months?
+3. Which selected dates recorded the highest and lowest attendance?
+4. How does average weekend attendance compare with weekday attendance?
+5. How can these patterns inform service planning?
+
+## Tools and Techniques
+
+- **Microsoft Excel:** Data analysis and dashboard development.
+- **Power Query:** Data preparation, cleaning and validation.
+- **Power Pivot:** Data modelling, relationships and DAX measures.
+- **DAX:** Calculation of attendance metrics and comparative indicators.
+- **Excel PivotTables and PivotCharts:** Interactive analysis and visualisation.
+- **Excel slicers:** Interactive filtering of dashboard results.
+
+## Analytical Approach
+
+The project followed an end-to-end analytical workflow:
+
+1. Business understanding and definition of analytical questions.
+2. Data understanding and exploration.
+3. Data preparation and validation using Power Query.
+4. Data modelling using Power Pivot.
+5. Creation of relationships between fact and dimension tables.
+6. Development of DAX measures.
+7. Analysis of weekday, monthly and selected-date attendance patterns.
+8. Dashboard development and presentation of findings.
+9. Formulation of recommendations and documentation of limitations.
+
+## Key Findings
+
+- Sunday had the highest average weekday attendance at **388.10**.
+- Saturday followed at **385.85**.
+- Tuesday had the lowest average weekday attendance at **268.09**.
+- Average weekend attendance was **38.67% higher** than average weekday attendance.
+- October had the highest monthly average at **340.20**, while November had the lowest at **261.57**.
+- Total attendance across the 11 selected dates was **3,629**.
+- 7 July 2018 recorded the highest selected-date attendance at **711**.
+
+## Business Recommendations
+
+- Review weekend staffing and resource allocation in light of higher average attendance.
+- Investigate monthly variations to understand potential operational and seasonal influences.
+- Examine unusually high-attendance dates to identify possible service pressures.
+- Monitor attendance alongside waiting times, workforce capacity and patient outcomes.
+
+## Business Value
+
+The analysis demonstrates how routinely collected healthcare attendance data can be transformed into actionable information.
+
+The dashboard provides a practical way to explore attendance patterns, identify periods of higher demand and support evidence-informed discussions about A&E service capacity and resource planning.
+
+## Limitations and Governance
+
+This is a descriptive analysis. It identifies attendance patterns but does not establish their causes.
+
+The selected-date total represents only the 11 dates included in that analysis, not the entire reporting period. Further investigation using additional operational and clinical data would be needed to support wider conclusions.
+
+## Project Files
+
+- `data/` — Dataset documentation and source data.
+- `dashboard/` — Dashboard screenshots.
+- `docs/` — Findings and recommendations.
+
+## Stakeholders
+
+The analysis is relevant to the following healthcare stakeholders:
+
+- **A&E Service Managers:** To understand attendance patterns and support operational planning.
+- **Emergency Department Clinical Leads:** To inform discussions about service pressures and patient care.
+- **Hospital Operations Managers:** To support workforce and resource allocation decisions.
+- **Public Health Teams:** To help identify attendance patterns that may inform alcohol-harm prevention and wider public health discussions.
+- **Healthcare Commissioners and Service Planners:** To support evidence-informed service planning and review of local healthcare demand.
+
+These are the intended users of the analysis; the project does not claim that these stakeholders were directly consulted.
+
+## Data Governance
+
+The analysis should be interpreted and shared in accordance with applicable  information governance principles and UK data protection requirements.
+
+- Use data only for its intended analytical purpose.
+- Maintain data accuracy, consistency and appropriate documentation.
+- Avoid including patient-identifiable or confidential information in published project files.
+- Ensure that findings are presented accurately, with limitations clearly stated.
+- Do not use descriptive attendance patterns alone to make clinical decisions or draw causal conclusions.
+
+The published project focuses on aggregated attendance information and analytical outputs.
+:::
+
+The Excel workbook and dashboard image will be added to the repository as project files.
+:::
