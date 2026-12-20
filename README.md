@@ -11,6 +11,11 @@ Accident and Emergency (A&E) departments play an important role in responding to
 
 From a public health perspective, analysing attendance patterns can also help identify when healthcare services may experience greater pressure and where further investigation or targeted prevention initiatives may be beneficial.
 
+
+## Project Dashboard
+
+![Alcohol-Related A&E Attendance Dashboard](dashboard/alcohol-attendance-dashboard.png)
+
 ## Business Questions
 
 1. Which days of the week record the highest average alcohol-related A&E attendance?
