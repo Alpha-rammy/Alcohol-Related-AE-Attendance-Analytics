@@ -88,11 +88,13 @@ This is a descriptive analysis. It identifies attendance patterns but does not e
 
 The selected-date total represents only the 11 dates included in that analysis, not the entire reporting period. Further investigation using additional operational and clinical data would be needed to support wider conclusions.
 
-## Project Files
+## Project Documentation
 
-- `data/` — Dataset documentation and source data.
-- `dashboard/` — Dashboard screenshots.
-- `docs/` — Findings and recommendations.
+- [Analytical Methodology](docs/analytical-methodology.md)
+- [Findings and Recommendations](docs/findings-and-recommendations.md)
+- [Dataset](data/)
+- [Dashboard Screenshot](dashboard/alcohol-attendance-dashboard.png)
+- [Download Excel Workbook](Alcohol-Related-AE-Attendance-Analysis.xlsx)
 
 ## Stakeholders
 
