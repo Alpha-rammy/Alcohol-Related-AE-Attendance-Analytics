@@ -78,11 +78,40 @@ The project followed an end-to-end analytical workflow:
 - Examine unusually high-attendance dates to identify possible service pressures.
 - Monitor attendance alongside waiting times, workforce capacity and patient outcomes.
 
+
+## Skills Demonstrated
+
+**Data Preparation and Quality**
+- Data cleaning and transformation using Power Query.
+- Data type validation and data quality checks.
+- Preparation of analysis-ready tables.
+
+**Data Modelling and Analysis**
+- Data modelling using Power Pivot.
+- Fact and dimension table organisation.
+- Relationships between analytical tables.
+- DAX measures and aggregation calculations.
+- Comparative analysis of weekday, weekend and monthly attendance.
+
+**Data Visualisation and Reporting**
+- Excel PivotTables and PivotCharts.
+- Interactive dashboard development.
+- KPI reporting and slicer-based filtering.
+- Communication of findings and recommendations.
+
+**Healthcare and Public Health Analytics**
+- Interpretation of alcohol-related A&E attendance patterns.
+- Understanding of emergency healthcare demand.
+- Identification of potential service-planning implications.
+- Consideration of data governance and analytical limitations.
+
+
 ## Business Value
 
 The analysis demonstrates how routinely collected healthcare attendance data can be transformed into actionable information.
 
 The dashboard provides a practical way to explore attendance patterns, identify periods of higher demand and support evidence-informed discussions about A&E service capacity and resource planning.
+
 
 ## Limitations and Governance
 
