@@ -47,6 +47,8 @@ The project aims to demonstrate how healthcare data can be transformed into mean
 
 ## Analytical Approach
 
+<img width="564" height="1976" alt="image" src="https://github.com/user-attachments/assets/8b73c605-657a-4015-a450-bf6242673984" />
+
 The project followed an end-to-end analytical workflow:
 
 1. Business understanding and definition of analytical questions.
