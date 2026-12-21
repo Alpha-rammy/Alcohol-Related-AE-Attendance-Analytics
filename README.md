@@ -173,3 +173,13 @@ The analysis should be interpreted and shared in accordance with applicable  inf
 
 The published project focuses on aggregated attendance information and analytical outputs.
 
+## Conclusion
+
+This project demonstrates an end-to-end healthcare data analytics workflow, from data preparation and modelling to exploratory analysis, interactive dashboard development and communication of findings.
+
+By examining alcohol-related A&E attendance across weekdays, months and selected dates, the project identifies patterns that may help healthcare stakeholders understand variations in emergency service demand.
+
+It also demonstrates the application of Microsoft Excel's analytical capabilities to transform healthcare data into meaningful information that can support evidence-informed operational planning and public health discussions.
+
+The project highlights the importance of combining technical data skills, healthcare understanding and responsible interpretation when delivering value through healthcare analytics.
+
